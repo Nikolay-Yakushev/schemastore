@@ -1,0 +1,19 @@
+{
+  "ApplyAllPMRules": false,
+  "JavaSettings": {
+    "DownloadDependencies": true,
+    "ExcludeFunctions": ["regex:*Logger.debug*"],
+    "ExcludeIssueTypes": ["XSS", "SqlInjection"],
+    "IncludeEntryPoints": [
+      "regex:*Controller*",
+      "location:/src/main/java/App.java:10:1:42:1"
+    ],
+    "Version": "17"
+  },
+  "ProgrammingLanguages": ["Java"],
+  "ProjectName": "app",
+  "ScanModules": ["StaticCodeAnalysis", "SecretDetection"],
+  "SkipGitIgnoreFiles": false,
+  "UseSecurityPolicies": false,
+  "Version": "1.12"
+}
